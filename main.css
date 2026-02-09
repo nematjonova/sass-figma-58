@@ -1,0 +1,290 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+body{
+    width: 100%;
+    font-family: Plus Jakarta Sans;
+}
+
+nav {
+  padding: 40px 60px;
+  border: 1px solid #C3D4E966;
+}
+
+nav h1 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  line-height: 150%;
+  letter-spacing: -3%;
+  color: #3563e9;
+}
+
+nav input {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: -2%;
+  text-align: justify;
+  color: #596780;
+  padding-left: 64px;
+}
+
+nav input::placeholder {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: -2%;
+  text-align: justify;
+  color: #596780;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+    padding: 32px 32px;
+    border-right: 1px solid #F3F5F7;
+    width: 360px;
+height: 1369px;
+opacity: 1;
+border-right-width: 1px;
+
+}
+
+.h3{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    h4{
+        color: #90A3BF;
+        font-family: Plus Jakarta Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+line-height: 150%;
+letter-spacing: -2%;
+text-align: justify;
+vertical-align: middle;
+    }
+}
+
+h3{
+    font-family: Plus Jakarta Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 150%;
+letter-spacing: -2%;
+text-align: justify;
+vertical-align: middle;
+
+}
+
+.maintext{
+    display: flex;
+    flex-direction:column ;
+    gap: 32px;
+}
+
+span{
+    color: #90A3BF;
+    font-family: Plus Jakarta Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: -2%;
+vertical-align: middle;
+
+}
+
+section{
+    display: flex;
+}
+
+.bigcard{
+    padding: 32px 93px;
+    background-color: #F6F7F9;
+    width: 1400px;
+}
+
+.card{
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.cards{
+padding: 24px 24px;
+background-color: #FFFFFF;
+width: 317px;
+height: 388px;
+opacity: 1;
+border-radius: 10px;
+display: flex;
+flex-direction: column;
+gap: 36px;
+.name{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.oil{
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+.oils{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.cost{
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+}
+p{
+    color: #90A3BF;
+    font-family: Plus Jakarta Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 14px;
+line-height: 150%;
+letter-spacing: -2%;
+vertical-align: middle;
+}
+h2{
+    color: #1A202C;
+    font-family: Plus Jakarta Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 150%;
+letter-spacing: -3%;
+vertical-align: middle;
+
+}
+h5{
+    font-family: Plus Jakarta Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+span{
+    font-family: Plus Jakarta Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+}
+}
+
+
+button{
+    background-color: #3563E9;
+    padding: 10px 20px;
+    color: white;
+top: 320px;
+left: 177px;
+gap: 8px;
+border-radius: 4px;
+padding-right: 20px;
+padding-left: 20px;
+font-family: Plus Jakarta Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: -2%;
+text-align: center;
+vertical-align: middle;
+}
+
+.bigcard{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.button{
+    display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+
+footer{
+    padding: 80px 60px;
+height: 480px;
+display: flex;
+flex-direction: column;
+gap: 36px;
+p{
+    font-family: Plus Jakarta Sans;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: -2%;
+vertical-align: middle;
+color: #13131399;
+}
+}
+
+
+.firsttext{
+    display: flex;
+    justify-content: space-between;
+}
+
+.foottext{
+    display: flex;
+    gap: 60px;
+}
+
+.logos{
+    flex-direction: column;
+    gap: 16px;
+    display: flex;
+
+}
+
+.about{
+    display: flex;
+    flex-direction: column;
+gap: 24px;
+}
+
+hr{
+    border: 1px solid #13131329;
+
+height: 0px;
+top: 360px;
+left: 60px;
+opacity: 1;
+border-width: 1px;
+
+}
+
+.p{
+    display: flex;
+    justify-content: space-between;
+}
+.h4{
+    display: flex;
+    gap: 60px;
+}
